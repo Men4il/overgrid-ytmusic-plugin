@@ -1,0 +1,16 @@
+{
+  "id": "ytmusic.player",
+  "name": "YouTube Music Player",
+  "version": "1.6.0",
+  "apiVersion": "3.0",
+  "kind": "logic",
+  "author": "Overgrid",
+  "description": "Музыкальный центр YouTube Music для Overgrid: виджеты «Студия» и «Мини», мини-плеер в DockBar, плейлисты аккаунта, поиск с обложками, тихие фоновые запросы и прокрутка колёсиком.",
+  "nativeDll": "ytmusic_plugin.dll",
+  "capabilities": [
+    "widgets",
+    "dock_badge",
+    "tray",
+    "hooks"
+  ]
+}
